@@ -5,6 +5,7 @@ I'm Quy, a full stack engineer who love recreating things from the scratch and c
 ### Products
 
 - [Scraper.run](https://scraper.run/) — a web scraping API that returns structured data (posts, comments, reviews, and authors) from 20+ platforms such as Twitter, YouTube, Reddit, TikTok, and Google Maps through a single interface, with an MCP server for AI assistants.
+- [Orkana](https://tmquy.com/orkana/) — a privacy-first time-tracking app that automatically monitors app, browser, and IDE activity, with productivity scoring, goals, and 100% local storage (macOS and Windows).
 
 ### Projects
 
